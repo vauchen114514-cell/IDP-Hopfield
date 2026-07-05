@@ -1,0 +1,21 @@
+Attribution Notice
+==================
+
+This repository contains simulation, analysis, plotting code, and selected
+source data for the manuscript:
+
+Topology, Noise, and Memory Capacity in Stimulus-Assisted Hopfield Networks
+
+Portions of the core Hopfield simulation code are adapted from:
+
+Simone Betteti, "IDP Hopfield model - Input-Driven dynamics for robust memory
+retrieval", Zenodo, doi:10.5281/zenodo.14873595.
+
+The upstream Zenodo release is licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0). This repository retains that attribution and is
+released under CC BY 4.0 unless otherwise stated.
+
+Major changes in this repository include code reorganization, sparse
+topology-generation utilities, M-mode and A-mode capacity sweeps, spectral-gap
+analysis, density-noise retrieval-map analysis, localized-corruption tests, and
+publication-oriented plotting scripts.

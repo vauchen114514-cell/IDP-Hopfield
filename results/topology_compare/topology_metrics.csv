@@ -1,0 +1,6 @@
+topology,k_mean,clustering
+WS p=0.0 (Regular),102.0,0.7426
+WS p=0.1 (Small-World),102.0,0.5527
+WS p=1.0 (Random),102.0,0.0987
+BA (Scale-Free),96.92,0.1739
+k-Regular (Uniform),102.0,0.0979
